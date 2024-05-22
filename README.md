@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @XhuljanoKocia
-- 👀 I’m interested in Javascript and PHP
-- 🌱 I’m currently learning React and Laravel
+- 👀 I’m interested in Frontend, Backend or Fullstack
+- 🌱 I’m currently learning React, Laravel and C#, .Net
 - 💞️ I’m looking to collaborate on any project
 - 📫 How to reach me xhuljanokocia@gmail.com
 
