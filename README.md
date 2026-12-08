@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @XhuljanoKocia
-- 👀 I’m interested in Frontend, Backend or Fullstack and WordPress roles
-- 🌱 I’m currently learning React, Laravel and C#, .Net
+- 👀 I'm a Full-stack Developer with experience in PHP, JavaScript, React, Laravel, Symfony
 - 💞️ I’m looking to collaborate on any project
 - 📫 How to reach me xhuljanokocia@gmail.com
 
